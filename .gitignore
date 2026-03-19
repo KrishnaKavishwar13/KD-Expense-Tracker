@@ -1,0 +1,22 @@
+# Environments
+venv/
+env/
+.env
+
+# IDEs
+.idea/
+.vscode/
+
+# Python caching
+__pycache__/
+*.pyc
+
+# User Data & Generated Files
+expenses.csv
+expenses_plot.png
+
+# Gradio specific
+.gradio/
+
+# Gradio alternative implementations
+Test*.py
